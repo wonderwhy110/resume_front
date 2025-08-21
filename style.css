@@ -308,6 +308,20 @@ span {
 .portfolio {
     background: var(--second-bg-color);
 }
+.extra-edu{
+    background: var(--second-bg-color);
+    box-sizing: border-box;
+   
+}
+.extra-edu img{
+    width:60rem;
+    margin: auto;
+    display: flex;
+}
+.extra-edu h2 {
+    margin-bottom: 5rem;
+    text-align: center;
+}
 
 .portfolio h2 {
     margin-bottom: 5rem;
@@ -385,7 +399,9 @@ span {
 }
 
 /*-------------- CONTACT --------------*/
-
+.contact{
+    background-color: var(--bg-color);;
+}
 .contact h2 {
     margin-bottom: 3rem;
 }
